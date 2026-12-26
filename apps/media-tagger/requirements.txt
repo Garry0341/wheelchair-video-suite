@@ -1,0 +1,9 @@
+# MediaTagger 核心运行依赖（看片、打标、高光、雪碧图、目录监听、Agent 索引）
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+pywebview>=5.3
+watchdog>=4.0.0
+natsort>=8.4.0
+numpy>=1.26.0

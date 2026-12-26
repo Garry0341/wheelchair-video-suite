@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: base,Microsoft YaHei,76,&H00FFFFFF,&H00FFFFFF,&H0013100D,&H80000000,-1,0,0,0,100,100,1,0,1,4,4,5,0,0,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:06.39,0:00:07.42,base,,0,0,0,,{\pos(1350,700)\fs164\bord5\shad4\fad(35,45)\fscx112\fscy112\t(0,140,\fscx100\fscy100)\bord6\shad6}{\c&H47FFE1&}八点
+Dialogue: 1,0:00:07.43,0:00:08.41,base,,0,0,0,,{\pos(960,779)\fs152\bord5\shad4\fad(35,45)\fscx112\fscy112\t(0,140,\fscx100\fscy100)\bord6\shad6}{\c&H47FFE1&}哦，九点了！
+Dialogue: 1,0:00:08.42,0:00:09.57,base,,0,0,0,,{\pos(960,885)\fs111\bord5\shad4\fad(35,45)}我才吃上饭

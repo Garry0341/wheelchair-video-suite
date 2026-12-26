@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+/* 单一清透白灰浅色主题（红绿色弱友好，完全避开绿色，零深色残留） */
+:root {
+  --bg-sidebar: #f7f8fa;
+  --border-sidebar: #eaeef4;
+  --bg-app: #ffffff;
+  --bg-panel: #f7f8fa;
+  --bg-panel-elevated: #ffffff;
+  --bg-canvas: #ffffff;
+  --bg-lane-alt: #f9fafc;
+  --bg-ruler: #f7f8fa;
+  --bg-hover: rgba(15, 23, 42, 0.045);
+  --bg-active: #ebf1fd;
+
+  --border-subtle: #eaeef4;
+  --border-strong: #d8e0ea;
+  --border-lane: #edf1f7;
+
+  --text-primary: #1f1f1f;
+  --text-secondary: #5f6368;
+  --text-ruler: #374151;
+  --text-muted: #80868b;
+
+  /* 五轨马卡龙浅色区分（完全避开绿色） */
+  --a-bg: #ffffff;
+  --a-border: #dde3ea;
+  --a-text: #1f1f1f;
+
+  --b-bg: #eff6ff;
+  --b-border: #bfdbfe;
+  --b-tag-bg: #dbeafe;
+  --b-tag-text: #1e40af;
+  --b-accent: #1a73e8;
+  --b-link-border: #60a5fa;
+  --b-text: #1e293b;
+
+  --m-bg: #f5f3ff;
+  --m-border: #ddd6fe;
+  --m-line: #7c3aed;
+  --m-wave: rgba(124, 58, 237, 0.14);
+  --m-text: #3b0764;
+
+  --sfx-bg: #fff1f2;
+  --sfx-border: #fecdd3;
+  --sfx-text: #be123c;
+
+  --n-bg: #fefce8;
+  --n-border: #fef08a;
+  --n-tag-bg: #fef9c3;
+  --n-tag-text: #854d0e;
+  --n-text: #422006;
+
+  /* 语义强调色 */
+  --accent: #1a73e8;
+  --accent-soft: #ebf1fd;
+  --accent-pill: #d3e3fd;
+  --fast-bg: #fee2e2;
+  --fast-text: #b91c1c;
+  --slow-bg: #dbeafe;
+  --slow-text: #1d4ed8;
+  --warn: #d97706;
+  --danger: #e11d48;
+  --danger-soft: #fff1f2;
+  --danger-border: #fda4af;
+
+  /* 阴影系统 */
+  --card-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --card-hover-shadow: 0 6px 20px rgba(15, 23, 42, 0.07);
+  --shadow-float: 0 8px 30px rgba(15, 23, 42, 0.09);
+  --shadow-modal: 0 24px 64px rgba(15, 23, 42, 0.14);
+
+  /* 输入框统一纯白底 */
+  --input-bg: #ffffff;
+  --input-border: #d8e0ea;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: "Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 统一纯白输入框 + 聚焦科技蓝 */
+.vts-input {
+  background-color: #ffffff;
+  border: 1px solid #d8e0ea;
+  color: #1f1f1f;
+  border-radius: 10px;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+  outline: none;
+}
+.vts-input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.14);
+}
+
+/* 28x28 规范化圆角图标按钮 */
+.vts-icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  transition: background-color 120ms ease, color 120ms ease;
+}
+.vts-icon-btn:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+.vts-icon-btn[data-active="true"] {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.selectable-block {
+  box-shadow: var(--card-shadow);
+  transition: box-shadow 180ms ease, border-color 180ms ease, top 180ms cubic-bezier(0.22, 1, 0.36, 1), height 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.selectable-block.is-dragging,
+[data-zooming="true"] .selectable-block {
+  transition: none !important;
+}
+.selectable-block:hover {
+  box-shadow: var(--card-hover-shadow);
+}
+
+@keyframes cardDropIn {
+  from {
+    opacity: 0;
+    transform: scaleY(0.86);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+.animate-card-drop {
+  animation: cardDropIn 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: top center;
+}
+
+/* 轻盈滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8e0ea;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa0a6;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* Markdown 卡片排版 */
+.a-roll-md p {
+  margin: 0 0 0.3rem 0;
+}
+.a-roll-md p:last-child {
+  margin-bottom: 0;
+}
+.a-roll-md strong {
+  font-weight: 600;
+  color: #1f1f1f;
+}
+.a-roll-md code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+  padding: 0.08em 0.38em;
+  border-radius: 5px;
+  background: #ebf1fd;
+  color: #1a73e8;
+}
+
+/* react-selecto 框选视觉 */
+.selecto-selection {
+  border: 1.5px solid #1a73e8 !important;
+  border-radius: 8px;
+  background: rgba(26, 115, 232, 0.1) !important;
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "实拍 Vlog 剪辑"
+  short_description: "从自然口播和现场声里找故事，剪出有反差、有温度的个人实拍短片"
+  default_prompt: "用 $personal-vlog-edit 从实拍素材里挑原声、梳理故事，把重音字幕、声画剪辑和配乐一起处理好。"

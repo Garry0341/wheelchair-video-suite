@@ -1,0 +1,33 @@
+# Python / Node 依赖与构建缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+dist/
+build/
+.cache/
+.pytest_cache/
+*.log
+
+# 私人运行期数据（严禁上传）
+apps/media-tagger/media_db*.json
+apps/media-tagger/transcripts_db.json
+apps/media-tagger/settings*.json
+apps/media-tagger/projects.json
+apps/media-tagger/tag_groups.json
+apps/media-tagger/transcripts/
+apps/media-tagger/agent_index/
+apps/media-tagger/release/
+apps/storyboard/workspace/
+apps/storyboard/deliverables/
+
+# 媒体与安装包
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.exe
+*.zip

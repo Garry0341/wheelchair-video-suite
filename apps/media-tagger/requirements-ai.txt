@@ -1,0 +1,6 @@
+# MediaTagger 可选本地 AI 双语字幕依赖（faster-whisper + 离线英译中）
+faster-whisper>=1.1.0
+ctranslate2>=4.5.0
+argostranslate>=1.9.6
+minisbd>=0.9.0
+sentencepiece>=0.2.0
